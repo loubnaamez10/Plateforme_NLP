@@ -369,4 +369,3 @@ Logs structurants:
 
 ---
 
-Si besoin, je peux aussi generer une version "architecture diagram" (Mermaid) et une section "runbook production" (incident 429, timeout, fallback loops, queue saturation).
